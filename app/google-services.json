@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "398312839507",
+    "project_id": "w-chat-ec30f",
+    "storage_bucket": "w-chat-ec30f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:398312839507:android:8cf8bf233d8650d975a9a6",
+        "android_client_info": {
+          "package_name": "com.example.w_chat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCE9cq0sJRGlamObQl4WjMleUJHKkmdROQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
